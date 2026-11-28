@@ -1,4 +1,5 @@
 ## Hi there 👋
+<img src="https://www.rustacean.net/assets/rustacean-flat-happy.svg" alt="Description" width="200">
 
 <!--
 **andreyeyy/andreyeyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
